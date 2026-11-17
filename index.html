@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+
+    <link rel="stylesheet" href="./src/css/reset.css" />
+    <link rel="stylesheet" href="./src/css/menu.css" />
+    <link rel="stylesheet" href="./src/css/style.css" />
+
+  </head>
+  <body>
+    <header class="cabecalho">
+      <div class="cabecalho-marca">
+        <h1 class="cabecalho-logo">Studio Aurora</h1>
+        <p class="cabecalho-slogan">BELEZA QUE REALÇA VOCÊ</p>
+      </div>
+      <nav class="navbar" aria-label="Navegação principal">
+        <ul class="navbar-lista">
+          <li><a class="navbar-link" href="#inicio">Início</a></li>
+          <li><a class="navbar-link" href="#servicos">Serviços</a></li>
+          <li>
+            <a class="navbar-link" href="#profissionais">Profissionais</a>
+          </li>
+          <li><a class="navbar-link" href="#sobre">Sobre</a></li>
+        </ul>
+      </nav>
+      <a class="botao-agendamento" href="#agendamento"> Solicitar horário </a>
+    </header>
+
+    <main>
+      <section id="inicio" class="inicio">
+        <!--Hero-->
+        <p class="inicio-destaque">BELEZA COM CUIDADO</p>
+
+        <h1 class="inicio-titulo">um momento de cuidado só seu</h1>
+
+        <p class="inicio-descricao">
+          No Studio Aurora, valorisamos sua beleza com atenção e carinho
+        </p>
+        <div class="inicio-botoes">
+          <button class="btn-primary">Escolher meu cuidado</button>
+          <button class="btn-secondary">Conhecer os Serviços</button>
+        </div>
+      </section>
+
+      <section id="servicos" class="servicos">
+        <!--Serviços-->
+        <div class="servicos-container">
+          <p class="servicos-destaque">NOSSOS SERVIÇOS</p>
+          <h2 class="servicos-titulo">Encontre seu próximo cuidado</h2>
+
+          <ul class="servicos-lista">
+            <li class="servico-card">
+              <img
+                src="./src/images/tesoura.pente.png"
+                alt="tesoura e pente"
+                class="icone-servico"
+              />
+              <h3 class="servico-nome">Corte Feminino</h3>
+              <p class="servico-preco">R$ 80</p>
+
+              <p class="servico-duracao">
+                <img
+                  src="./src/images/relogio.png"
+                  alt="relogio"
+                  class="icone-duracao"
+                />
+                <span>60 minutos</span>
+              </p>
+            </li>
+
+            <li class="servico-card">
+              <img
+                src="./src/images/secador.png"
+                alt="secador"
+                class="icone-servico"
+              />
+              <h3 class="servico-nome">Escova</h3>
+              <p class="servico-preco">R$ 60</p>
+
+              <p class="servico-duracao">
+                <img
+                  src="./src/images/relogio.png"
+                  alt="relogio"
+                  class="icone-duracao"
+                />
+                <span>45 minutos</span>
+              </p>
+            </li>
+
+            <li class="servico-card">
+              <img
+                src="./src/images/manicure.png"
+                alt="manicure"
+                class="icone-servico"
+              />
+              <h3 class="servico-nome">Manicure</h3>
+              <p class="servico-preco">R$ 35</p>
+
+              <p class="servico-duracao">
+                <img
+                  src="./src/images/relogio.png"
+                  alt="relogio"
+                  class="icone-duracao"
+                />
+                <span>45 minutos</span>
+              </p>
+            </li>
+
+            <li class="servico-card">
+              <img
+                src="./src/images/sobrancelha.png"
+                alt="sobrancelha"
+                class="icone-servico"
+              />
+              <h3 class="servico-nome">Design de Sobrancelhas</h3>
+              <p class="servico-preco">R$ 40</p>
+
+              <p class="servico-duracao">
+                <img
+                  src="./src/images/relogio.png"
+                  alt="relogio"
+                  class="icone-duracao"
+                />
+                <span>30 minutos</span>
+              </p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="profissionais" class="profissionais">
+        <!--Profissionais-->
+        <div class="profissionais-container">
+          <p class="profissionais-destaque">NOSSOS PROFISSIONAIS</p>
+          <h2 class="profissionais-titulo">Conheça quem cuida de você</h2>
+          <ul class="profissionais-lista">
+            <li class="profissional-card">
+              <img
+                src="./src/images/Retrato profissional de Camila no salão-1.png"
+                alt="profissional 1"
+                class="profissional-foto"
+              />
+              <div class="profissional-conteudo">
+                <h3 class="profissional-nome">Camila</h3>
+                <p class="profissional-especialidade">Corte e escova</p>
+                <p class="profissional-descricao">
+                  Apaixonada por ealçar a beleza única de cada mulher, com
+                  técnicas modernas o cuidado.
+                </p>
+              </div>
+            </li>
+            <li class="profissional-card">
+              <img
+                src="./src/images/Júlia, manicurista do Studio Aurora-3.png"
+                alt="profissional 2"
+                class="profissional-foto"
+              />
+              <div class="profissional-conteudo">
+                <h3 class="profissional-nome">Júlia</h3>
+                <p class="profissional-especialidade">Manicure</p>
+                <p class="profissional-descricao">
+                  Cuida de cada detalhe para que suas mãos sempre expressem a sua
+                  melhor versão.
+                </p>
+              </div>
+            </li>
+            <li class="profissional-card">
+              <img
+                src="./src/images/Retrato de Marina no Studio Aurora-4.png"
+                alt="profissional 3"
+                class="profissional-foto"
+              />
+              <div class="profissional-conteudo">
+                <h3 class="profissional-nome">Marina</h3>
+                <p class="profissional-especialidade">Design de Sobrancelhas</p>
+                <p class="profissional-descricao">
+                  Especialista em realçar olhares, com um design personalizado e
+                  harmonioso   para você.
+              </p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="agendamento" class="agendamento">
+        <!--Agendamento-->
+        <div class="container">
+          <p class="agendamento-destaque">Agendamento</p>
+          <h2 class="agendamento-titulo">Reserve um momento para você</h2>
+
+          <form id="form-agendamento" class="agendamento-layout">
+            <!-- Campos que a cliente vai preencher -->
+            <div class="agendamento-campos">
+              <div class="campo">
+                <label for="servico">Serviço</label>
+
+                <select id="servico" name="servico" required>
+                  <option value="">Selecione um serviço</option>
+                  <option value="corte">Corte feminino</option>
+                  <option value="escova">Escova</option>
+                  <option value="manicure">Manicure</option>
+                  <option value="sobrancelhas">Design de sobrancelhas</option>
+                </select>
+              </div>
+
+              <div class="campo">
+                <label for="profissional">Profissional</label>
+
+                <select id="profissional" name="profissional" required>
+                  <option value="">Selecione uma profissional</option>
+                  <option value="camila">Camila</option>
+                  <option value="julia">Júlia</option>
+                  <option value="marina">Marina</option>
+                </select>
+              </div>
+
+              <div class="campo">
+                <label for="data">Data desejada</label>
+                <input type="date" id="data" name="data" required />
+              </div>
+
+              <fieldset class="campo campo-horarios">
+                <legend>Horário desejado</legend>
+
+                <div class="lista-horarios">
+                  <label class="opcao-horario">
+                    <input type="radio" name="horario" value="09:00" required />
+                    <span>09:00</span>
+                  </label>
+
+                  <label class="opcao-horario">
+                    <input type="radio" name="horario" value="10:30" />
+                    <span>10:30</span>
+                  </label>
+
+                  <label class="opcao-horario">
+                    <input type="radio" name="horario" value="13:00" />
+                    <span>13:00</span>
+                  </label>
+
+                  <label class="opcao-horario">
+                    <input type="radio" name="horario" value="14:30" />
+                    <span>14:30</span>
+                  </label>
+
+                  <label class="opcao-horario">
+                    <input type="radio" name="horario" value="16:00" />
+                    <span>16:00</span>
+                  </label>
+                </div>
+              </fieldset>
+
+              <div class="campo campo-nome">
+                <label for="nome">Seu nome</label>
+
+                <input
+                  type="text"
+                  id="nome"
+                  name="nome"
+                  autocomplete="given-name"
+                  placeholder="Digite seu nome"
+                  required
+                />
+              </div>
+            </div>
+
+            <!-- Resumo das escolhas -->
+            <div class="agendamento-resumo">
+              <h3 class="resumo-titulo">Seu atendimento</h3>
+
+              <dl class="resumo-dados">
+                <dt>Serviço</dt>
+                <dd id="resumo-servico">Selecione um serviço</dd>
+
+                <dt>Profissional</dt>
+                <dd id="resumo-profissional">Selecione uma profissional</dd>
+
+                <dt>Data e horário</dt>
+                <dd id="resumo-data-horario">Escolha a data e o horário</dd>
+
+                <dt>Duração</dt>
+                <dd id="resumo-duracao">—</dd>
+
+                <dt>Valor</dt>
+                <dd id="resumo-valor" class="resumo-preco">—</dd>
+              </dl>
+
+              <button type="submit" class="botao-whatsapp">
+                Solicitar pelo WhatsApp
+              </button>
+
+              <p class="resumo-aviso">
+                Horários demonstrativos. Disponibilidade sujeita à confirmação
+                pela profissional.
+              </p>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <section id="sobre" class="sobre">
+        <img
+          src="./src/images/Interior elegante do Studio Aurora-5.png"
+          alt="Interior do salão com cadeiras e espelhos"
+        />
+
+        <div class="sobre-texto">
+          <p>Sobre nós</p>
+          <h2>Um espaço para cuidar de você</h2>
+
+          <p>
+            Um ambiente acolhedor, moderno e pensado para que você se sinta bem
+            em todos os momentos.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="rodape">
+      <div>
+        <p class="rodape-marca">Studio Aurora</p>
+        <p>Beleza que realça você</p>
+      </div>
+
+      <p>Projeto demonstrativo para portfólio.</p>
+    </footer>
+  </body>
+</html>

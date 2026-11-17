@@ -1,0 +1,78 @@
+.cabecalho {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+}
+
+.cabecalho-logo {
+  font-family: "Playfair Display", serif;
+  font-weight: 600;
+  font-size: 2rem;
+}
+
+.cabecalho-slogan{
+  font-family: "Inter", sans-serif;
+  letter-spacing: 0.3em;
+  text-align: center;
+  font-weight: 200;
+  font-size: 9px;
+  color: #3f3e3e;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.navbar-lista {
+  display: grid;
+  grid-template-columns: repeat(4, auto);
+  gap: 24px;
+  align-items: center;
+}
+
+.navbar-link {
+  position: relative;
+  display: inline-block;
+  font-weight: 400;
+  padding-bottom: 8px;
+  color: #35282c;
+  transition: color 0.3s ease;
+}
+
+/* Cria a linha embaixo do link */
+.navbar-link::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+
+  width: 100%;
+  height: 2px;
+  background-color: #722f45;
+
+  transform: scaleX(0);
+  transform-origin: left;
+}
+
+/* Mostra a linha ao passar o mouse ou focar pelo teclado */
+.navbar-link:hover::after,
+.navbar-link:focus-visible::after {
+  transform: scaleX(1);
+}
+
+.navbar-link:hover,
+.navbar-link:focus-visible {
+  color: #722f45;
+}
+
+.botao-agendamento {
+  background-color: #5d2938;
+  color: #fff;
+  padding: 8px 18px;
+  font-weight: 200;
+  border-radius: 6px;
+  text-decoration: none;
+}
