@@ -76,3 +76,31 @@
   border-radius: 6px;
   text-decoration: none;
 }
+
+@media (max-width: 759px) {
+  .cabecalho {
+    flex-direction: column;
+    gap: 20px;
+    padding: 24px 16px;
+  }
+
+  .cabecalho-marca {
+    text-align: center;
+  }
+
+  .navbar {
+    width: 100%;
+  }
+
+  .navbar-lista {
+    width: 100%;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    text-align: center;
+  }
+
+  .botao-agendamento {
+    width: 100%;
+    text-align: center;
+  }
+}
