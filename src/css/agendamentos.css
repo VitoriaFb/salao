@@ -1,0 +1,184 @@
+.agendamento {
+  padding: 40px 32px;
+  background-color: #ebc8ce;
+}
+.agendamento .container {
+  width: 100%;
+  max-width: 1200px;
+  margin-inline: auto;
+}
+.agendamento-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  gap: 20px;
+  align-items: stretch;
+}
+.agendamento-campos,
+.agendamento-resumo {
+  min-width: 0;
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 12px;
+}
+
+.agendamento-campos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.campo {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.campo label,
+.campo legend {
+  font-size: 14px;
+}
+
+.campo select,
+.campo input[type="date"],
+.campo input[type="text"] {
+  width: 100%;
+  min-width: 0;
+  padding: 10px 12px;
+  border: 1px solid #d8d8d8;
+  border-radius: 6px;
+  background-color: #ffffff;
+  font: inherit;
+  font-size: 14px;
+}
+
+.campo-nome {
+  grid-column: 1 / -1;
+}
+
+.campo-horarios {
+  border: 0;
+  padding: 0;
+}
+
+.campo-horarios legend {
+  margin-bottom: 8px;
+}
+
+.lista-horarios {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.opcao-horario {
+  position: relative;
+  cursor: pointer;
+}
+
+/* Mantém o radio acessível, mas esconde seu círculo */
+.opcao-horario input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.opcao-horario span {
+  display: block;
+  padding: 9px 12px;
+  border: 1px solid #d8d8d8;
+  border-radius: 6px;
+  font-size: 13px;
+  text-align: center;
+}
+
+/* Aparência do horário escolhido */
+.opcao-horario input:checked + span {
+  background-color: #722f45;
+  border-color: #722f45;
+  color: #ffffff;
+}
+
+/* Indicação de foco ao usar o teclado */
+.opcao-horario input:focus-visible + span {
+  outline: 2px solid #722f45;
+  outline-offset: 3px;
+}
+
+.resumo-titulo {
+  padding-bottom: 12px;
+  border-bottom: 1px solid #eadfe2;
+  color: #722f45;
+}
+
+.resumo-dados {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 10px 12px;
+  align-items: baseline;
+  margin-top: 12px;
+}
+
+.resumo-dados dt {
+  margin: 0;
+  font-size: 12px;
+  color: #75666b;
+}
+
+.resumo-dados dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+  font-size: 13px;
+}
+
+.resumo-dados .resumo-preco {
+  font-family: "Playfair Display", serif;
+  font-size: 28px;
+  font-weight: 600;
+  color: #722f45;
+}
+
+.botao-whatsapp {
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px;
+  border: 0;
+  border-radius: 6px;
+  background-color: #722f45;
+  color: #ffffff;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.botao-whatsapp:hover {
+  background-color: #542233;
+}
+
+.resumo-aviso {
+  margin-top: 12px;
+  font-size: 12px;
+  text-align: center;
+  color: #75666b;
+}
+
+@media (max-width: 995px) {
+  .agendamento-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .agendamento {
+    padding: 32px 16px;
+  }
+
+  .agendamento-campos {
+    grid-template-columns: 1fr;
+  }
+
+  .agendamento-campos,
+  .agendamento-resumo {
+    padding: 20px;
+  }
+}
