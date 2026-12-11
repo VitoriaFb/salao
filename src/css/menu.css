@@ -1,3 +1,13 @@
+.cabecalho,
+.inicio,
+.servicos,
+.profissionais,
+.sobre {
+  width: 100%;
+  max-width: 1200px;
+  margin-inline: auto;
+}
+
 .cabecalho {
   display: flex;
   justify-content: space-between;

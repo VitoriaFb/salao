@@ -30,24 +30,35 @@
   font-size: 1rem;
   line-height: 1.5;
   color: #493138;
+  margin-top: 16px;
 }
 .inicio-botoes {
   display: flex;
+  flex-wrap: wrap;
   gap: 16px;
   margin-top: 24px;
 }
 
 .btn-primary,
 .btn-secondary {
-  color: #722f45;
-  padding: 12px 15px;
+   display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 20px;
+  border: 1px solid #722f45;
   border-radius: 8px;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.4;
+  text-align: center;
   text-decoration: none;
-  font-weight: 300;
-  transition: 
+  cursor: pointer;
+  transition:
     background-color 0.3s ease,
     color 0.3s ease;
 }
+
 .servico-botao {
   width: 100%;
   height: auto;
@@ -86,6 +97,7 @@
     transform 0.3s ease,
     box-shadow 0.3s ease;
 }
+
 .servico-card:hover {
   transform: translateY(-8px);
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
@@ -207,7 +219,7 @@
 .rodape {
   max-width: 1136px;
   margin-inline: auto;
-  padding: 16px 0;
+  padding: 24px 34px;
   border-top: 1px solid #eadfe2;
   display: flex;
   justify-content: space-between;
@@ -231,10 +243,6 @@
   font-size: 11px;
   color: #75666b;
 }
-
-
-
-
 
 
 @media (max-width: 767px) {
@@ -273,22 +281,21 @@
 
 }
 
-/* @media (max-width: 920px) {
-  .inicio-botoes {
-    flex-direction: column;
-    align-items: flex-start;
-  }
-
-  .btn-primary,
-  .btn-secondary {
-    width: auto;
-    max-width: 100%;
-    padding: 12px 20px;
-    text-align: center;
+/* Tablet: dois cards por linha */
+@media (max-width: 995px) {
+  .servicos-lista {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
-@media (max-width: 767px) {
-  .profissionais-lista {
-    grid-template-columns: 1fr;
+
+/* Celular: um card por linha */
+@media (max-width: 480px) {
+  .servicos {
+    padding-inline: 16px;
   }
-} */
+
+  .servicos-lista {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}
